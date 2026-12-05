@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="Landing.css">
+</head>
+<body>
+    <header id="home" class="site-header">
+  <div class="container nav-bar">
+    <a href="#home" class="brand">
+      <img src="logo.png" alt="Joy Creative Academic Hub logo"
+        class="logo-img">
+      <span class="logo-text">Joy Creative Academic Hub</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+    <main>
+    <section class="hero">
+      <div class="container">
+        <h2>End-to-End Academic Research &amp; Statistical Analysis for Final Year Students &amp; Researchers</h2>
+        <p>From Chapter 1 to Chapter 5, questionnaire design, and SPSS/EViews analysis—delivered with precision and clarity.</p>
+        <a href="#contact" class="btn btn-primary">Request a Consultation</a>
+      </div>
+    </section>
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Project Writing</h3>
+            <p>Structured research guidance and drafting across Chapters 1 to 5 tailored to departmental standards. We offer comprehensive support from concept to completion.</p>
+          </article>
+          <article class="card">
+            <h3>Data Analysis</h3>
+            <p>Quantitative statistical modeling, hypothesis testing, and clean tables using SPSS, EViews, and Excel.</p>
+          </article>
+          <article class="card">
+            <h3>Editing &amp; Proofreading</h3>
+            <p>Formatting cleanup, citation alignment, and grammar refinement for print-ready submission.</p>
+          </article>
+          <article class="card">
+            <h3>Printing &amp; Binding </h3>
+            <p>Professional printing (upto 15 naira per page) and binding services for final submissions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Pricing Packages</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Editing &amp; Proofreading</h3>
+            <p class="price">₦1,000 – ₦5,000</p>
+            <ul>
+              <li>Formatting &amp; layout cleanup</li>
+              <li>Grammar &amp; flow check</li>
+              <li>Reference consistency</li>
+            </ul>
+            <a href="#Contact" class="btn btn-outline">Choose Plan</a>
+          </article>
+          <article class="card featured">
+            <span class="badge">Most Popular</span>
+            <h3>Project Writing</h3>
+            <p class="price">₦50,000 – ₦70,000</p>
+            <ul>
+              <li>Full Chapters 1–5 support</li>
+              <li>Questionnaire &amp; methodology design</li>
+              <li>Revisions included</li>
+            </ul>
+            <a href="#Contact" class="btn btn-primary">Choose Plan</a>
+          </article>
+
+          <article class="card">
+            <h3>Data Analysis</h3>
+            <p class="price">₦25,000 – ₦30,000</p>
+            <ul>
+              <li>SPSS / EViews / Excel analysis</li>
+              <li>Clear Chapter 4 interpretation</li>
+              <li>Charts &amp; summary tables</li>
+            </ul>
+            <a href="#Contact" class="btn btn-outline">Choose Plan</a>
+          </article>
+          <article class="card">
+            <h3>Printing &amp; Binding</h3>
+            <p class="price">₦15 per page</p>
+            <ul>
+              <li>Professional printing</li>
+              <li>Binding options available</li>
+              <li>Ready for submission</li>
+            </ul>
+            <a href="#Contact" class="btn btn-outline">Choose Plan</a>
+            </article>
+        </div>
+      </div>
+    </section>
+  </main>
+    <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Contact Us</h2>
+        <p>Ready to start your project? Reach out directly or send a quick inquiry.</p>
+        <p>Email: <a href="mailto:johnsonsolomon639@gmail.com">johnsonsolomon639@gmail.com</a></p>
+      </div>
+
+      <form class="contact-form" action="mailto:johnsonsolomon639@gmail.com" method="POST" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="service">Service Needed</label>
+        <select id="service" name="service">
+            <option value="">--Please choose an option--</option>
+            <optgroup label="Academic Services">
+            <option value="printing-binding">Printing &amp; Binding (₦15 per page)</option>
+            <option value="project-writing">Project Writing (₦50,000 – ₦70,000)</option>
+            <option value="data-analysis">Data Analysis (₦25,000 – ₦30,000)</option>
+            <option value="editing">Editing &amp; Proofreading (₦1,000 – ₦5,000)</option>
+            </optgroup>
+        </select>
+
+        <label for="message">Project Details</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us your department, topic, or timeline..."></textarea>
+
+        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+      </form>
+    </div>
+  </footer>
+
+</body>
+</html>
